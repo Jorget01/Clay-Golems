@@ -1,0 +1,31 @@
+plugins {
+    id 'fabric-loom' version '1.14.10'
+}
+version = "1.0.0"
+group = "dev.jorget"
+base { archivesName = "clay-guardians" }
+repositories { mavenCentral() }
+dependencies {
+    minecraft "com.mojang:minecraft:1.21.11"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:0.20.1"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:0.141.7+1.21.11"
+}
+loom {
+    splitEnvironmentSourceSets()
+    mods {
+        clayguardians {
+            sourceSet sourceSets.main
+            sourceSet sourceSets.client
+        }
+    }
+}
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = "UTF-8"
+}
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+    withSourcesJar()
+}

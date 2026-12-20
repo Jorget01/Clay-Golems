@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "clayguardians",
+  "version": "1.0.0",
+  "name": "Clay Golems",
+  "description": "Make clay golems that patrol fences and walls, ring a bell to warn you, and defend their home.",
+  "environment": "*",
+  "icon": "assets/clayguardians/icon.png",
+  "entrypoints": {
+    "main": [
+      "dev.jorget.clayguardians.ClayGuardians"
+    ],
+    "client": [
+      "dev.jorget.clayguardians.client.ClayGuardiansClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": ">=0.141.7+1.21.11",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  },
+  "mixins": [
+    "clayguardians.mixins.json"
+  ]
+}
