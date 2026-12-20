@@ -1,5 +1,5 @@
 # Clay Golems
-
+# [DOWNLOAD](https://modrinth.com/plugin/foodsize](https://modrinth.com/mod/clay_golems)
 <img src="assets/clay-golems-icon.png" alt="Clay Golems icon" width="128">
 
 Build a clay golem with a carved pumpkin. Raw golems look for shelter when it rains; fired golems patrol your fence, ring a bell to warn you, and fight monsters.
