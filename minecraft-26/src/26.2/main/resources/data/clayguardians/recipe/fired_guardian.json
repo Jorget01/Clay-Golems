@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": "clayguardians:unfired_guardian",
+  "result": {
+    "id": "clayguardians:fired_guardian"
+  },
+  "experience": 0.35,
+  "cookingtime": 140
+}
